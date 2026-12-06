@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Підбір стратегії резервного копіювання</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Підбір стратегії резервного копіювання</h1>
+  <form id="form">
+    <label>Обсяг даних, ГБ <input type="number" id="volume" value="200" min="1"></label>
+    <label>Допустима втрата даних (RPO), год <input type="number" id="rpo" value="24" min="0"></label>
+    <label>Скільки днів зберігати копії <input type="number" id="days" value="30" min="1"></label>
+    <button type="submit">Підібрати</button>
+  </form>
+  <div id="result"></div>
+  <script src="app.js"></script>
+</body>
+</html>
