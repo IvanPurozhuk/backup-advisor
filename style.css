@@ -2,3 +2,4 @@ body { font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; }
 label { display: block; margin-bottom: 10px; }
 input { width: 120px; margin-left: 8px; }
 button { padding: 6px 16px; }
+#result { margin-top: 16px; padding: 10px; border: 1px solid #2e7d32; border-radius: 6px; }
