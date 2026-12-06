@@ -12,5 +12,6 @@ document.getElementById("form").addEventListener("submit", function (e) {
   const rpo = Number(document.getElementById("rpo").value);
   const days = Number(document.getElementById("days").value);
   document.getElementById("result").textContent =
-    chooseStrategy(volume, rpo) + ". Зберігати копії: " + days + " дн.";
+    chooseStrategy(volume, rpo) + ". Зберігати копії: " + days + " дн. " +
+    "Правило 3-2-1: 3 копії, 2 різні носії, 1 копія поза офісом.";
 });
